@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.10)
 
 project(marine_acoustic_msgs)
 
@@ -35,5 +35,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 # cmake-format: on
 
 ament_export_dependencies(rosidl_default_runtime)
+
+if(BUILD_TESTING)
+  find_package(ament_cmake_pytest REQUIRED)
+  ament_add_pytest_test(test_messages test/test_messages.py)
+endif()
 
 ament_package()

@@ -13,7 +13,7 @@ There are many ways to contribute to our goal of developing standardized ROS mes
 
 This repository only has two branches:
 1) `main` supports ROS1 Noetic
-2) `ros2` supports ROS2 Foxy, Humble and Rolling
+2) `ros2` supports ROS2 Humble, Jazzy, Lyrical and Rolling
 
 Rather than encouraging feature branches, we expect most development and proposals to occur via pull requests from forks.
 
